@@ -87,33 +87,19 @@ a:focus-visible { outline: 2px solid var(--global-theme-color); outline-offset: 
   .home-hero h1 { font-size: 2.3rem; }
 }
 
-/* Coherent institution monograms and conceptual research diagrams. */
-.home-portfolio .research-grid { gap: 1.15rem; }
-.home-portfolio .research-card { padding: 1rem 1.15rem 1.2rem; gap: .65rem; border-top: 1px solid var(--global-divider-color); }
-.research-visual { color: var(--global-theme-color); background: var(--portfolio-surface); border: 1px solid var(--global-divider-color); border-radius: 5px; margin-bottom: .45rem; overflow: hidden; }
-.research-visual svg { display: block; width: 100%; height: auto; max-height: 185px; font-family: 'Inter', sans-serif; }
-.home-portfolio .experience-item { display: grid; grid-template-columns: 48px minmax(0, 1fr) max-content; gap: 0 1rem; align-items: start; padding: 1.1rem 0; }
-.institution-mark { width: 46px; height: 46px; display: flex; align-items: center; justify-content: center; border: 1px solid currentColor; border-radius: 7px; font-weight: 700; font-size: .68rem; letter-spacing: .035em; background: var(--mark-bg); color: var(--mark-ink); box-sizing: border-box; }
-.mark-sia { --mark-bg: #f5f0e3; --mark-ink: #826323; }
-.mark-swat { --mark-bg: #fbede7; --mark-ink: #b14c2b; }
-.mark-nus { --mark-bg: #eaf0f7; --mark-ink: #284b77; }
-.mark-cnr { --mark-bg: #eaf0f3; --mark-ink: #405d70; }
-.mark-huawei { --mark-bg: #f8e9ea; --mark-ink: #9f3840; }
-.mark-sapienza { --mark-bg: #f3e8eb; --mark-ink: #80354e; font-family: Georgia, serif; font-size: 1.25rem; }
-html[data-theme='dark'] .institution-mark { background: var(--global-card-bg-color); }
-html[data-theme='dark'] .mark-sia { --mark-ink: #d8bc7a; }
-html[data-theme='dark'] .mark-swat { --mark-ink: #f3a388; }
-html[data-theme='dark'] .mark-nus { --mark-ink: #a0bfe6; }
-html[data-theme='dark'] .mark-cnr { --mark-ink: #a6c1d2; }
-html[data-theme='dark'] .mark-huawei { --mark-ink: #f0a1a8; }
-html[data-theme='dark'] .mark-sapienza { --mark-ink: #e3a4bd; }
+/* Compact editorial research cards and institution logos. */
+.home-portfolio .research-grid { gap: 1rem; }
+.home-portfolio .research-card { padding: 1.15rem 1.25rem; gap: .45rem; border-top: 1px solid var(--global-divider-color); }
+.home-portfolio .research-card h3 { font-size: 1.08rem; line-height: 1.45; }
+.home-portfolio .research-links { padding-top: .4rem; }
+.home-portfolio .experience-item { display: grid; grid-template-columns: 40px minmax(0, 1fr) max-content; gap: 0 .95rem; align-items: start; padding: .95rem 0; }
+.institution-logo { display: block; width: 40px; height: 40px; object-fit: contain; border-radius: 3px; margin-top: .12rem; }
 .experience-copy { min-width: 0; }
-.experience-copy p + p { margin-top: .2rem; }
+.experience-copy p + p { margin-top: .18rem; }
 .experience-copy p em { font-size: .85rem; }
 .home-portfolio .experience-period { white-space: nowrap; text-align: right; padding-top: .16rem; font-variant-numeric: tabular-nums; }
 @media (max-width: 650px) {
-  .home-portfolio .experience-item { grid-template-columns: 40px minmax(0, 1fr); gap: .3rem .8rem; }
-  .institution-mark { width: 38px; height: 38px; font-size: .59rem; }
-  .mark-sapienza { font-size: 1.1rem; }
+  .home-portfolio .experience-item { grid-template-columns: 36px minmax(0, 1fr); gap: .3rem .75rem; }
+  .institution-logo { width: 36px; height: 36px; }
   .home-portfolio .experience-period { grid-column: 2; text-align: left; padding-top: 0; }
 }
