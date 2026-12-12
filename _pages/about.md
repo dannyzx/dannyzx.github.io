@@ -8,7 +8,6 @@ profile:
   align: right
   image: my_pic.jpg
   image_circular: false
-  address: Singapore
 news: False
 latest_posts: False
 selected_papers: False
@@ -33,25 +32,35 @@ social: true
   <div class="research-grid">
     <article class="research-card">
       <p class="research-kicker">Journal of Global Optimization · 2026</p>
-      <h3>HALO</h3>
-      <p>An efficient global optimization algorithm with adaptive estimates of the local Lipschitz constants.</p>
+      <h3>Adaptive Lipschitzian Global Optimization</h3>
+      <p>A deterministic global optimization algorithm that adaptively estimates local Lipschitz constants to improve search efficiency.</p>
       <div class="research-links"><a href="https://doi.org/10.1007/s10898-025-01555-9">Read paper ↗</a><a href="https://github.com/dannyzx/HALO">Source code ↗</a></div>
     </article>
     <article class="research-card">
       <p class="research-kicker">Neural Networks · 2024</p>
-      <h3>Learning active subspaces</h3>
-      <p>Discovering important features with Gaussian radial basis functions neural networks.</p>
+      <h3>Interpretable Neural Networks and Active Subspaces</h3>
+      <p>A machine learning framework for supervised dimensionality reduction and feature importance estimation using Gaussian radial basis functions.</p>
       <div class="research-links"><a href="https://doi.org/10.1016/j.neunet.2024.106335">Read paper ↗</a><a href="https://github.com/dannyzx/GRBF-NNs">Source code ↗</a></div>
     </article>
   </div>
 </section>
 
 <section class="home-section" aria-labelledby="experience-heading">
-  <h2 id="experience-heading">Experience &amp; education</h2>
+  <h2 id="experience-heading">Professional experience</h2>
   <div class="experience-list">
-    <div class="experience-item"><div><h3>Singapore Airlines</h3><p>Lead Data Scientist</p></div><span class="experience-period">Current</span></div>
-    <div class="experience-item"><div><h3>SWAT Mobility</h3><p>Data Scientist · Transportation, logistics and supply chain optimization</p></div></div>
-    <div class="experience-item"><div><h3>National University of Singapore</h3><p>Postdoctoral Researcher</p></div></div>
-    <div class="experience-item"><div><h3>Sapienza University of Rome</h3><p>PhD in Operations Research · Global optimization algorithms</p></div></div>
+    <div class="experience-item"><div><h3>Singapore Airlines</h3><p>Lead Data Scientist</p></div><span class="experience-period">Dec 2026 – Present</span></div>
+    <div class="experience-item"><div><h3>SWAT Mobility</h3><p>Data Scientist</p><p>Production optimization systems, mathematical modeling, solver design and scalable Python implementation.</p></div><span class="experience-period">Mar 2025 – Dec 2026</span></div>
+    <div class="experience-item"><div><h3>National University of Singapore</h3><p>Research Fellow</p><p>Machine learning, optimization, forecasting and interpretable AI.</p></div><span class="experience-period">Mar 2022 – Feb 2025</span></div>
+    <div class="experience-item"><div><h3>National Research Council of Italy (CNR)</h3><p>Machine Learning Researcher</p><p>Bayesian recurrent neural networks for multivariate time series forecasting, applied to ship motion prediction.</p></div><span class="experience-period">Dec 2021 – Apr 2022</span></div>
+    <div class="experience-item"><div><h3>Huawei Research</h3><p>Machine Learning Research Intern</p><p>Machine learning for high-dimensional time series, combining deep learning, feature selection and optimization.</p></div><span class="experience-period">Sep 2020 – Mar 2021</span></div>
+  </div>
+</section>
+
+<section class="home-section" aria-labelledby="education-heading">
+  <h2 id="education-heading">Education</h2>
+  <div class="experience-list">
+    <div class="experience-item"><div><h3>PhD in Operations Research</h3><p>Sapienza University of Rome · Global optimization algorithms</p></div><span class="experience-period">2017–2020</span></div>
+    <div class="experience-item"><div><h3>MSc in Management Engineering</h3><p>Sapienza University of Rome</p></div><span class="experience-period">2014–2017</span></div>
+    <div class="experience-item"><div><h3>BSc in Engineering / Industrial Management</h3><p>Sapienza University of Rome</p></div><span class="experience-period">2010–2014</span></div>
   </div>
 </section>
