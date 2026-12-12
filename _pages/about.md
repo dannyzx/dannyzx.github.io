@@ -59,8 +59,8 @@ social: true
 <section class="home-section" aria-labelledby="education-heading">
   <h2 id="education-heading">Education</h2>
   <div class="experience-list">
-    <div class="experience-item"><div><h3>PhD in Operations Research</h3><p>Sapienza University of Rome · Global optimization algorithms</p></div><span class="experience-period">2017–2020</span></div>
-    <div class="experience-item"><div><h3>MSc in Management Engineering</h3><p>Sapienza University of Rome</p></div><span class="experience-period">2014–2017</span></div>
-    <div class="experience-item"><div><h3>BSc in Engineering / Industrial Management</h3><p>Sapienza University of Rome</p></div><span class="experience-period">2010–2014</span></div>
+    <div class="experience-item"><div><h3>PhD in Operations Research</h3><p>Sapienza University of Rome</p><p><em>Thesis: A Lipschitzian Global Optimization Algorithm and Machine Learning for Fluid Dynamics</em></p></div><span class="experience-period">2017–2020</span></div>
+    <div class="experience-item"><div><h3>MSc in Management Engineering</h3><p>Sapienza University of Rome</p><p><em>Thesis: Non-Linear Dimensionality Reduction Models for Simulation-based Design Optimization</em></p></div><span class="experience-period">2014–2017</span></div>
+    <div class="experience-item"><div><h3>BSc in Engineering / Industrial Management</h3><p>Sapienza University of Rome</p><p><em>Thesis: A Combinatorial Optimization Model for the Hub Location Problem</em></p></div><span class="experience-period">2010–2014</span></div>
   </div>
 </section>
