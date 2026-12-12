@@ -43,7 +43,15 @@ module Jekyll
         end
 
         def bust_css_cache(file_name)
-            CacheDigester.new(file_name: file_name, directory: 'assets/_sass').digest!
+            # Hash the Sass entry point and imported partials, rather than a missing directory.
+            sources = ['assets/css/main.scss'] + Dir.glob('_sass/**/*').select { |f| File.file?(f) }.sort
+            digest = Digest::MD5.new
+            sources.each do |source|
+                digest.update(source)
+                digest.update(File.binread(source))
+            end
+            # Preserve the original asset URL, including any configured baseurl.
+            [file_name, '?', digest.hexdigest].join
         end
     end
 end
