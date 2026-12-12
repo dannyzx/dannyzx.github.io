@@ -103,3 +103,24 @@ a:focus-visible { outline: 2px solid var(--global-theme-color); outline-offset: 
   .institution-logo { width: 36px; height: 36px; }
   .home-portfolio .experience-period { grid-column: 2; text-align: left; padding-top: 0; }
 }
+
+/* Projects & Software — self-contained research portfolio. */
+.software-portfolio { display: grid; gap: 1.15rem; max-width: 100%; margin: 1.65rem 0 2.5rem; }
+.software-project { min-width: 0; padding: 1.5rem 1.65rem; background: var(--global-card-bg-color); border: 1px solid var(--global-divider-color); border-radius: 7px; }
+.software-project .software-category { color: var(--global-theme-color); font-size: .73rem; font-weight: 650; text-transform: uppercase; letter-spacing: .075em; margin: 0 0 .45rem; }
+.software-project h2 { font-size: 1.65rem; line-height: 1.25; margin: 0 0 .22rem; overflow-wrap: anywhere; }
+.software-project .software-subtitle { color: var(--portfolio-heading); font-size: .98rem; font-weight: 500; margin: 0 0 .75rem; }
+.software-description { max-width: 74ch; color: var(--global-text-color-light); font-size: .92rem; line-height: 1.75; margin: 0 0 1rem; }
+.software-tags { list-style: none; display: flex; flex-wrap: wrap; gap: .4rem; padding: 0; margin: 0 0 1.15rem; }
+.software-tags li { background: var(--portfolio-surface); color: var(--global-theme-color); font-size: .76rem; font-weight: 500; padding: .18rem .55rem; border-radius: 4px; }
+.software-footer { border-top: 1px solid var(--global-divider-color); padding-top: .85rem; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: .5rem 1.2rem; }
+.software-footer .software-journal { color: var(--global-text-color-light); font-size: .82rem; margin: 0; }
+.software-links { display: flex; flex-wrap: wrap; gap: .5rem 1.2rem; }
+.software-links a, .software-all a { color: var(--global-theme-color); font-size: .85rem; font-weight: 600; }
+.software-links i, .software-all i { margin-right: .24rem; }
+.software-all { text-align: center; margin: .5rem 0 0; }
+@media (max-width: 650px) {
+  .software-project { padding: 1.15rem; }
+  .software-project h2 { font-size: 1.4rem; }
+  .software-footer { flex-direction: column; align-items: flex-start; }
+}
