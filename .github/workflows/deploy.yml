@@ -17,18 +17,20 @@ permissions:
 jobs:
   deploy:
     # available images: https://github.com/actions/runner-images#available-images
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     steps:
     - name: Checkout 🛎️
-      uses: actions/checkout@v3
+      uses: actions/checkout@v5
     - name: Setup Ruby
       uses: ruby/setup-ruby@v1
       with:
-        ruby-version: '3.2.2'
+        ruby-version: '3.2'
         bundler-cache: true
     - name: Install and Build 🔧
       run: |
-        pip3 install --upgrade jupyter
+        python3 -m venv "$RUNNER_TEMP/jekyll-venv"
+        source "$RUNNER_TEMP/jekyll-venv/bin/activate"
+        python -m pip install --upgrade jupyter
         npm install -g mermaid.cli
         export JEKYLL_ENV=production
         bundle exec jekyll build
