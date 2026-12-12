@@ -2,7 +2,7 @@
 layout: page
 permalink: /publications/
 title: publications
-description: check my google scholar for the full list.
+description: 'Selected publications. For a complete list, see my <a href="https://scholar.google.com/citations?user=twXKPkMAAAAJ">Google Scholar profile</a>.'
 nav: true
 nav_order: 1
 ---
